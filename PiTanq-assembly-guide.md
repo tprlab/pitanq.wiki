@@ -46,13 +46,13 @@ Attach the motor to the side with M3 screws
 ![](https://pitanq.com/img/guide/motor.jpg)
 ## Attach wheels
 Attach the driving wheel to the motor shaft:
-![](https://pitanq.com/img/guide/motor_connect.jpg)
+![](https://pitanq.com/img/guide/wheel_motor.png)
 Attach a wheel to another end of the side with two washers and M4 screw:
-![](https://pitanq.com/img/guide/rim_wheel.jpg)
-Then attach the other wheels.
+![](https://pitanq.com/img/guide/rim_wheel.png)
+Then attach the other wheels the same way.
 
 The whole side looks like that:
-![](https://pitanq.com/img/guide/whole_side.jpg)
+![](https://pitanq.com/img/guide/whole_side.png)
 
 Put tracks on the wheels with wheels rims between the track teeth. Adjust the tracks length and connect both sides with a black needle.
 
