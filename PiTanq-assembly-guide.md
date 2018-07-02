@@ -95,7 +95,8 @@ We recommend to set up SD card and insert it into Raspberry Pi before putting it
 * Insert the adapter to the computer
 * Create a text file “wpa_supplicant.conf”
 * Type or paste:
-'''
+
+```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 country=US
@@ -105,7 +106,8 @@ network={
     psk="PASSWORD-TO-YOUR-WIFI"
     key_mgmt=WPA-PSK
 }
-'''
+```
+
 * It is recommended to create an empty file named “ssh”. I will allow a remote access to the Raspberry Pi.
 * Insert SD Card to Raspberry Pi
 
