@@ -58,6 +58,7 @@ Put tracks on the wheels with wheels rims between the track teeth. Adjust the tr
 
 ## Attach sides to plate
 Using M4 screws attach side to the plate.
+
 ![](https://pitanq.com/img/guide/chassis.jpg)
 
 ## Attach standoffs to plate
@@ -67,3 +68,78 @@ Using black M3 screws attach the brass standoffs at top of the plate.
 ## Attach battery holder to the plate
 Using 2 M3 flat head screws attach the battery holder to the bottom of the plate
 ![](https://pitanq.com/img/guide/battery_holder.jpg)
+
+## Camera assemble
+### Assembly camera stand
+### Attach camera stand to the chassis plate
+Using 2 M2 screws and nuts attach the camera stand with rear holes.
+Make sure the stand mount allows to tilt to the right angle to the right and left.
+![](https://pitanq.com/img/guide/cam_stand.jpg)
+
+## Attach Camera and the ultrasonic sensor to the camera board
+Remove paper from the camera board
+Using 4 M2 screws and nuts attach the camera to the board
+(Use a piece of scotch patch to back the camera again the plate)
+Using 4 M1.6 screws and nuts attach the ultrasonic sensor to the board
+![](https://pitanq.com/img/guide/cam_board.jpg)
+
+## Attach camera board to stand
+Using the vertical slots set the board on the stand fins.
+Pull the camera cable underneath into the gap between servo-motor and lower part of the stand
+![](https://pitanq.com/img/guide/stand_panel.jpg)
+
+## Prepare SD Card
+We recommend to set up SD card and insert it into Raspberry Pi before putting it on the acrylic plate. 
+### Configure Wi-Fi
+* Insert SD card to the adapter
+* Insert the adapter to the computer
+* Create a text file “wpa_supplicant.conf”
+* Type or paste:
+'''
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=US
+
+network={
+    ssid="NAME-OF-YOUR-WIFI"
+    psk="PASSWORD-TO-YOUR-WIFI"
+    key_mgmt=WPA-PSK
+}
+'''
+* It is recommended to create an empty file named “ssh”. I will allow a remote access to the Raspberry Pi.
+* Insert SD Card to Raspberry Pi
+
+## Electrical assemble
+Remove paper from the acrylic plate
+Put the acrylic plate such way the most holes are on the right side
+Using short M3 screws attach to the plate:
+* Raspberry Pi
+Using long M3 screws attach to the plate:
+* Power Converter
+* Motor Controller
+* PWM Controller
+![](https://pitanq.com/img/guide/plate.jpg)
+
+## Wiring
+### Wire Raspberry Pi and Motor Driver
+* Using 15cm blue wire connect Raspberry Pi #40 to Motor Driver IN4
+* Using 15cm green wire connect Raspberry Pi #38 to Motor Driver IN3
+* Using 15cm yellow wire connect Raspberry Pi #36 to Motor Driver IN2
+* Using 15cm orange wire connect Raspberry Pi #32 to Motor Driver IN1
+
+![](https://pitanq.com/img/guide/rasp_motor.jpg)
+
+### Wire Raspberry Pi and PWM Controller
+* Using 15cm red wire connect Raspberry Pi #2 to PWM VCC 
+* Using 15cm black wire connect Raspberry Pi #9 to PWM GND
+* Using 15cm white wire connect Raspberry Pi #3 to PWM SCA 
+* Using 15cm brown wire connect Raspberry Pi #5 to PWM SCL
+
+![](https://pitanq.com/img/guide/rasp_pwm.jpg)
+
+### Connect Raspberry Pi and Power Converter and prepare leads
+* Connect Raspberry Pi mini-USB with Power converter
+* Attach wire leads to Motor Driver
+* Attach wire leads to PWM Controller
+
+![](https://pitanq.com/img/guide/connect_usb.jpg)
