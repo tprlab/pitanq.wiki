@@ -193,11 +193,10 @@ Then attach 3 more wires of the ultrasonic sensor:
 
 ## Raspberry Pi pinout
 Source: https://learn.adafruit.com/assets/22438
-![](https://pitanq.com/img/guide/gamin_pin_legend.jpg)
+![](https://pitanq.com/img/guide/gamin_pin_legend.png)
 
 ## Software setup
-Download an application for Android
-https://play.google.com/store/apps/details?id=tprlab.com.pitanq
+Download an application for Android on [Google Play](https://play.google.com/store/apps/details?id=tprlab.com.pitanq)
 ## Turn the tank on
 * Put the batteries into the holder (Charge them if necessary).
 * Turn on the small switch on the holder.
@@ -206,17 +205,16 @@ https://play.google.com/store/apps/details?id=tprlab.com.pitanq
 * Find IP-address of the Raspberry.
 (
 _I would recommend Fing software for that (absolutely no affiliation) or check the WI-FI router connections._
-_Fing on Google Play:_
-_https://play.google.com/store/apps/details?id=com.overlook.android.fing_
+_[Fing on Google Play](https://play.google.com/store/apps/details?id=com.overlook.android.fing)_
 )
 * Run the PiTanq application
 * Enter the found IP address:
-![](https://pitanq.com/img/guide/pitanq_main_small_cut.jpg)
+![](https://pitanq.com/img/guide/pitanq_main_small_cut.png)
 * As far as everything OK, the dashboard screen should appear:
-![](https://pitanq.com/img/guide/dash_empty.jpg)
+![](https://pitanq.com/img/guide/dash_empty.png)
 
 On this screen you can:
-* Update a python service working on the Raspberry. (The update means the code will be update from the master branch of this repo: https://github.com/tprlab/pitanq)
+* Update a python service working on the Raspberry. (The update means the code will be updated from the master branch of this repo: https://github.com/tprlab/pitanq)
 * Control the tank movements (blue buttons)
 * Control pan and tilt  of the camera stand (orange buttons)
 * Take a photo (red button)
