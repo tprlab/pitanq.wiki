@@ -193,7 +193,7 @@ Then attach 3 more wires of the ultrasonic sensor:
 
 ## Raspberry Pi pinout
 Source: https://learn.adafruit.com/assets/22438
-![](https://pitanq.com/img/guide/gaming_pin_legend.png)
+![](https://pitanq.com/img/guide/gaming_pin-legend.png)
 
 ## Software setup
 Download an application for Android on [Google Play](https://play.google.com/store/apps/details?id=tprlab.com.pitanq)
