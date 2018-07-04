@@ -145,3 +145,81 @@ Using long M3 screws attach to the plate:
 * Attach wire leads to PWM Controller
 
 ![](https://pitanq.com/img/guide/connect_usb.jpg)
+## Attach plate to chassis
+Attach the acrylic plate to the chassis standoffs with 4 black M3 screws
+![](https://pitanq.com/img/guide/plate_chassis.jpg)
+
+## Connect camera
+Connect camera cable to Raspberry Pi
+![](https://pitanq.com/img/guide/rasp_cam.jpg)
+
+## Connect Power Converter with Motor Driver, PWM Controller and Battery
+Use leads from the battery holder, Motor Driver and PWM controller to connect them to terminals of Power Converter.
+Red wires are going to IN+ terminal, Black wires are going to IN- terminal.
+![](https://pitanq.com/img/guide/connect.jpg)
+
+## Wire Camera Stand and PWM Controller
+Attach cables of stand servomotors to PWM controller:
+* The lower cable is going to 0 channel.
+* The upper cable is going to 1 channel.
+![](https://pitanq.com/img/guide/servo_wire.jpg)
+
+## Wire Motor Controller and motors
+Attach motors leads to the motor controller terminals.
+Right motor side leads are going to the right side of the controller.
+Left motor leads are going to the left side of the controller.
+Red leads are going to front terminals.
+![](https://pitanq.com/img/guide/motor_connect.jpg)
+
+## Wire Raspberry Pi and Ultrasonic sensor
+Using a scotch patch attach Level Shifter to the plate (on the left from Raspberry Pi, the power pins of the chip are toward the rear - look at the back side of Level Shifter to identify the power pins).
+Attach 6 wires to the Level Shifter:
+(One side of the Level Shifter is marked 3V, another one - 5V)
+Attach 5V side wires to:
+* V+ pin of last (or any free) channel of PWM
+* GND pin of the same channel of PWM
+* Echo pin of the ultrasonic sensor
+Attach 3V side wires to:
+* 3V pin of Raspberry Pi (Pin #1, the first on the far inner side)
+* GND pin of Raspberry Pi (Pin #6, the third on the far outer side)
+* GPIO19 pin of Raspberry Pi (Pin #35, the third on the near inner side)
+
+Then attach 3 more wires of the ultrasonic sensor:
+* The longest wire goes from VCC pin of the sensor to 5V pin of Raspberry Pi (Pin #4, the second on the far outer side)
+* GND pin of the sensor goes to pin #39 (the first on the near inner side)
+* TRIG pin of the sensor goes to pin# 37 (the second on the near inner side)
+
+![](https://pitanq.com/img/guide/sound_wire.jpg)
+
+## Raspberry Pi pinout
+Source: https://learn.adafruit.com/assets/22438
+![](https://pitanq.com/img/guide/gamin_pin_legend.jpg)
+
+## Software setup
+Download an application for Android
+https://play.google.com/store/apps/details?id=tprlab.com.pitanq
+## Turn the tank on
+* Put the batteries into the holder (Charge them if necessary).
+* Turn on the small switch on the holder.
+## Control the PiTanq
+* Wait for a minute when Raspberry Pi loaded
+* Find IP-address of the Raspberry.
+(
+_I would recommend Fing software for that (absolutely no affiliation) or check the WI-FI router connections._
+_Fing on Google Play:_
+_https://play.google.com/store/apps/details?id=com.overlook.android.fing_
+)
+* Run the PiTanq application
+* Enter the found IP address:
+![](https://pitanq.com/img/guide/pitanq_main_small_cut.jpg)
+* As far as everything OK, the dashboard screen should appear:
+![](https://pitanq.com/img/guide/dash_empty.jpg)
+
+On this screen you can:
+* Update a python service working on the Raspberry. (The update means the code will be update from the master branch of this repo: https://github.com/tprlab/pitanq)
+* Control the tank movements (blue buttons)
+* Control pan and tilt  of the camera stand (orange buttons)
+* Take a photo (red button)
+After a photo has been taken it is possible
+* Find a cat using OpenCV-provided Haar cascade for cat faces.
+* Detect objects using Tensoflow-powered neural network and OpenCV-DNN module.
