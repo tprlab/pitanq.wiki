@@ -221,3 +221,5 @@ On this screen you can:
 After a photo has been taken it is possible
 * Find a cat using OpenCV-provided Haar cascade for cat faces.
 * Detect objects using Tensoflow-powered neural network and OpenCV-DNN module.
+
+You can get more info or buy the tank on the [product site](pitanq.com).
